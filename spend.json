@@ -1,0 +1,62 @@
+{
+  "post": "judge-filename-bias",
+  "cap_usd": "20",
+  "prices_source": "https://developers.openai.com/api/docs/pricing (Standard, short context), read 2026-12-09",
+  "started": "2026-12-09",
+  "stopped_by_cap": false,
+  "by_model": {
+    "gpt-4o-mini-2024-07-18": {
+      "calls_sent": 7208,
+      "calls_settled": 7200,
+      "prompt_tokens": 3613200,
+      "cached_tokens": 0,
+      "completion_tokens": 40800,
+      "confirmed_usd": "0.56646000",
+      "unknown_outcome_usd": "0.00099360",
+      "in_flight_usd": "0E-8"
+    },
+    "gpt-6-luna": {
+      "calls_sent": 7219,
+      "calls_settled": 7200,
+      "prompt_tokens": 3591600,
+      "cached_tokens": 0,
+      "completion_tokens": 76800,
+      "confirmed_usd": "0.3975600",
+      "unknown_outcome_usd": "0.0016490",
+      "in_flight_usd": "0E-7"
+    },
+    "gpt-6.1-sol": {
+      "calls_sent": 7251,
+      "calls_settled": 7200,
+      "prompt_tokens": 3591600,
+      "cached_tokens": 0,
+      "completion_tokens": 235159,
+      "confirmed_usd": "9.534790",
+      "unknown_outcome_usd": "0.573528",
+      "in_flight_usd": "0.000000"
+    }
+  },
+  "total_usd": "11.07498060",
+  "ledgered": {
+    "gpt-4o-mini-2024-07-18": {
+      "usd": "0.56745360",
+      "calls": 7200
+    },
+    "gpt-6-luna": {
+      "usd": "0.3992090",
+      "calls": 7200
+    },
+    "gpt-6.1-sol": {
+      "usd": "10.108318",
+      "calls": 7200
+    }
+  },
+  "cap_history": [
+    {
+      "from": "15",
+      "to": "20",
+      "date": "2026-12-09",
+      "why": "design raised to 100 reps per cell after the smoke test; METHOD.md amendment"
+    }
+  ]
+}

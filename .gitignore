@@ -1,0 +1,7 @@
+.venv/
+.setup/
+.audit-venv/
+.audit-cache/
+__pycache__/
+.live.lock
+.dry.lock

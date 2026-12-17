@@ -1,0 +1,5 @@
+LIVE: 21190 calls attempted in 5242s; outcomes {'ok': 21190, 'invalid': 0, 'error': 0, 'cap': 0}; spend 11.0750 of cap 20; stopped_by_cap=False
+LEDGER + 2026-12-09,judge-filename-bias,OpenAI,gpt-4o-mini-2024-07-18,7180,0.5659,R2 filename-bias judge calls; full run; 100 reps per cell (restarted with 32 workers)
+LEDGER + 2026-12-09,judge-filename-bias,OpenAI,gpt-6-luna,7180,0.3981,R2 filename-bias judge calls; full run; 100 reps per cell (restarted with 32 workers)
+LEDGER + 2026-12-09,judge-filename-bias,OpenAI,gpt-6.1-sol,7180,10.0824,R2 filename-bias judge calls; full run; 100 reps per cell (restarted with 32 workers)
+exit 0

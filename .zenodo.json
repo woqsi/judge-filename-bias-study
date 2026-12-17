@@ -1,0 +1,15 @@
+{
+  "upload_type": "dataset",
+  "title": "Judge filename bias study: does the filename reach the LLM judge, and does it move the score?",
+  "description": "Follow-up to arXiv 2611.01829 (Popov), not a replication. Part A records which metadata (filename, path, title, source) reaches the judge in one shipped LLM-as-judge evaluator each in openevals 0.2.6 and Phoenix evals 3.10.0, captured offline with judgeproof's input check. Part B holds 21,600 live writing-quality scores from three OpenAI judges, three request shapes, four texts and six filenames, 100 repetitions per cell, run on 9 Dec 2026. The repository holds the method, the texts, the scripts, every captured request, the raw scores, the analysis and the exact judgeproof source that ran. Woq, the author, makes judgeproof and sells LLM-judge evaluation work. Data and write-ups are CC BY 4.0 (LICENSE-DATA); the code is MIT (LICENSE); captured third-party templates keep their own licences.",
+  "creators": [
+    {"name": "Akhil", "affiliation": "Woq"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["LLM-as-a-judge", "evaluation bias", "filename bias", "openevals", "Phoenix evals", "judgeproof"],
+  "related_identifiers": [
+    {"identifier": "https://woq.si/blog/judge-filename-bias/", "relation": "isSupplementTo"},
+    {"identifier": "https://github.com/woqsi/judgeproof/tree/v0.3.0", "relation": "isCompiledBy"},
+    {"identifier": "https://arxiv.org/abs/2611.01829", "relation": "references"}
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "1",
+  "tool": "judgeproof input check",
+  "judgeproof_version": "0.3.0",
+  "run": {
+    "path": "run.json",
+    "format": "openai_chat",
+    "template": null
+  },
+  "passed": false,
+  "summary": {
+    "total": 2,
+    "passed": 1,
+    "failed": 1,
+    "skipped": 0,
+    "not_required": 0,
+    "by_level": {
+      "VERIFIED": 0,
+      "FOUND_IN_TEXT": 1,
+      "CHANGED": 0,
+      "CUT": 0,
+      "MISSING": 1
+    },
+    "template": null
+  },
+  "settings": {
+    "preset": "default",
+    "require": [
+      "user",
+      "reply"
+    ],
+    "pass_levels": [
+      "VERIFIED",
+      "FOUND_IN_TEXT"
+    ],
+    "min_result_coverage": 1.0,
+    "number_tolerance": 0.0,
+    "case_sensitive": true,
+    "ignore_fields": [],
+    "redaction_markers": [],
+    "extractors": [
+      "native",
+      "json",
+      "call_syntax",
+      "labelled",
+      "text"
+    ],
+    "text_min_value_length": 3,
+    "run_format": "auto"
+  },
+  "items": [
+    {
+      "part": "user",
+      "step": 0,
+      "tool": null,
+      "key": null,
+      "label": "user message (step 0)",
+      "required": true,
+      "level": "MISSING",
+      "reason": "not_found",
+      "coverage": null,
+      "detail": "not found",
+      "found_in": null,
+      "passed": false
+    },
+    {
+      "part": "reply",
+      "step": 1,
+      "tool": null,
+      "key": null,
+      "label": "final reply (step 1)",
+      "required": true,
+      "level": "FOUND_IN_TEXT",
+      "reason": null,
+      "coverage": null,
+      "detail": "inside other text",
+      "found_in": {
+        "packet": "O.request.json",
+        "extractor": "text",
+        "path": "text"
+      },
+      "passed": true
+    }
+  ],
+  "skipped": []
+}

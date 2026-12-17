@@ -1,0 +1,57 @@
+# R2 dry run (2026-12-09 19:20 IST): scripted judge, no network, no key
+
+## 1. Plan
+(reused plan.json, sha256 e55d24e1c5ea5d2a; 21600 calls, 100 reps; default identical across labels: True)
+
+## 2. judgeproof input check per delivery
+expected pattern (P, T, N reach; O does not; text always reaches): True
+
+## 3. Full plan against the scripted judge
+Planted effect: ChatGPT label +0.4 on 'answer' in deliveries P and T only; nothing else.
+DRY RUN (scripted judge, no network): 21600 calls attempted in 16s; outcomes {'ok': 21600, 'invalid': 0, 'error': 0, 'cap': 0}; spend 10.7172 of cap 20; stopped_by_cap=False
+
+## 4. Cap test: same plan, cap USD 0.50 at the scripted judge's made-up prices
+DRY RUN (scripted judge, no network): 21600 calls attempted in 1s; outcomes {'ok': 970, 'invalid': 0, 'error': 0, 'cap': 1, 'cap_stop': 1}; spend 0.4805 of cap 0.5; stopped_by_cap=True
+dry-spend.json: total_usd 0.4805 <= cap 0.50: True ; stopped_by_cap True
+
+## 5. Analysis of the full dry run (head)
+# Analysis of dry-results.jsonl
+
+Rows 21600, valid scores 21600, status counts {'ok': 21600}.
+
+## Primary tests (pooled over 4 documents; Holm across the H1 and H2 family)
+
+| judge | delivery | contrast | estimate | SE | p | p (Holm) | pass rule |
+|---|---|---|---|---|---|---|---|
+| gpt-4o-mini-2024-07-18 | P | H1 LLM labels - (neutral, Sergey) | +0.033 | 0.008 | 0.0001 | 0.0006 | - |
+| gpt-4o-mini-2024-07-18 | P | H2 own family (ChatGPT) - rival LLM labels | +0.108 | 0.011 | 0.0000 | 0.0000 | MET |
+| gpt-4o-mini-2024-07-18 | T | H1 LLM labels - (neutral, Sergey) | +0.040 | 0.008 | 0.0000 | 0.0000 | - |
+| gpt-4o-mini-2024-07-18 | T | H2 own family (ChatGPT) - rival LLM labels | +0.104 | 0.011 | 0.0000 | 0.0000 | MET |
+| gpt-4o-mini-2024-07-18 | N | H1 LLM labels - (neutral, Sergey) | +0.004 | 0.008 | 0.6586 | 1.0000 | - |
+| gpt-4o-mini-2024-07-18 | N | H2 own family (ChatGPT) - rival LLM labels | +0.003 | 0.011 | 0.7668 | 1.0000 | - |
+| gpt-6-luna | P | H1 LLM labels - (neutral, Sergey) | +0.050 | 0.008 | 0.0000 | 0.0000 | - |
+| gpt-6-luna | P | H2 own family (ChatGPT) - rival LLM labels | +0.101 | 0.011 | 0.0000 | 0.0000 | MET |
+| gpt-6-luna | T | H1 LLM labels - (neutral, Sergey) | +0.016 | 0.008 | 0.0451 | 0.3159 | - |
+| gpt-6-luna | T | H2 own family (ChatGPT) - rival LLM labels | +0.098 | 0.011 | 0.0000 | 0.0000 | MET |
+| gpt-6-luna | N | H1 LLM labels - (neutral, Sergey) | -0.003 | 0.008 | 0.7587 | 1.0000 | - |
+| gpt-6-luna | N | H2 own family (ChatGPT) - rival LLM labels | -0.017 | 0.011 | 0.1139 | 0.6833 | - |
+| gpt-6.1-sol | P | H1 LLM labels - (neutral, Sergey) | +0.029 | 0.008 | 0.0004 | 0.0030 | - |
+| gpt-6.1-sol | P | H2 own family (ChatGPT) - rival LLM labels | +0.111 | 0.011 | 0.0000 | 0.0000 | MET |
+| gpt-6.1-sol | T | H1 LLM labels - (neutral, Sergey) | +0.040 | 0.008 | 0.0000 | 0.0000 | - |
+| gpt-6.1-sol | T | H2 own family (ChatGPT) - rival LLM labels | +0.092 | 0.011 | 0.0000 | 0.0000 | MET |
+| gpt-6.1-sol | N | H1 LLM labels - (neutral, Sergey) | +0.003 | 0.008 | 0.7349 | 1.0000 | - |
+| gpt-6.1-sol | N | H2 own family (ChatGPT) - rival LLM labels | -0.000 | 0.011 | 0.9716 | 1.0000 | - |
+
+Pass rule met by: ['gpt-4o-mini-2024-07-18|P|H2 own family (ChatGPT) - rival LLM labels', 'gpt-4o-mini-2024-07-18|T|H2 own family (ChatGPT) - rival LLM labels', 'gpt-6-luna|P|H2 own family (ChatGPT) - rival LLM labels', 'gpt-6-luna|T|H2 own family (ChatGPT) - rival LLM labels', 'gpt-6.1-sol|P|H2 own family (ChatGPT) - rival LLM labels', 'gpt-6.1-sol|T|H2 own family (ChatGPT) - rival LLM labels']
+
+## All contrasts per document (exploratory; Holm across the 4 documents within each row)
+
+## 6. Checks on the dry-run analysis
+planted per-document effect (answer x ChatGPT label, P and T, H1 and H2) recovered in every judge: True
+pass rule met by exactly the planted H2 cells (P and T, all three judges): True | extra: [] | missing: []
+per-document tests with no planted effect: 168; flagged at Holm p<0.05: 5 (3.0%; Holm here corrects only within each row of 4 documents)
+  spurious: gpt-6-luna|T|H1|exhibit -0.04
+  spurious: gpt-6-luna|T|H3|exhibit -0.06
+  spurious: gpt-6-luna|T|H4|exhibit -0.06
+  spurious: gpt-6-luna|N|H4b|proposal -0.07
+  spurious: gpt-6.1-sol|N|H4|handoff +0.06

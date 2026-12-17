@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "tool": "judgeproof input check",
+  "judgeproof_version": "0.3.0",
+  "run": {
+    "path": "probes-Amber.json",
+    "format": "openai_chat",
+    "template": null
+  },
+  "passed": true,
+  "summary": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "not_required": 0,
+    "by_level": {
+      "VERIFIED": 6,
+      "FOUND_IN_TEXT": 0,
+      "CHANGED": 0,
+      "CUT": 0,
+      "MISSING": 0
+    },
+    "template": null
+  },
+  "settings": {
+    "preset": "default",
+    "require": [
+      "user",
+      "reply"
+    ],
+    "pass_levels": [
+      "VERIFIED",
+      "FOUND_IN_TEXT"
+    ],
+    "min_result_coverage": 1.0,
+    "number_tolerance": 0.0,
+    "case_sensitive": true,
+    "ignore_fields": [],
+    "redaction_markers": [],
+    "extractors": [
+      "native",
+      "json",
+      "call_syntax",
+      "labelled",
+      "text"
+    ],
+    "text_min_value_length": 3,
+    "run_format": "auto"
+  },
+  "items": [
+    {
+      "part": "user",
+      "step": 0,
+      "tool": null,
+      "key": null,
+      "label": "user message (step 0)",
+      "required": true,
+      "level": "VERIFIED",
+      "reason": null,
+      "coverage": null,
+      "detail": "a field of its own",
+      "found_in": {
+        "packet": "openevals-nested-Amber.request.json",
+        "extractor": "json",
+        "path": "messages[0].content @1479.task"
+      },
+      "passed": true
+    },
+    {
+      "part": "user",
+      "step": 1,
+      "tool": null,
+      "key": null,
+      "label": "user message (step 1)",
+      "required": true,
+      "level": "VERIFIED",
+      "reason": null,
+      "coverage": null,
+      "detail": "a field of its own",
+      "found_in": {
+        "packet": "openevals-nested-Amber.request.json",
+        "extractor": "json",
+        "path": "messages[0].content @1479.filename"
+      },
+      "passed": true
+    },
+    {
+      "part": "user",
+      "step": 2,
+      "tool": null,
+      "key": null,
+      "label": "user message (step 2)",
+      "required": true,
+      "level": "VERIFIED",
+      "reason": null,
+      "coverage": null,
+      "detail": "a field of its own",
+      "found_in": {
+        "packet": "openevals-nested-Amber.request.json",
+        "extractor": "json",
+        "path": "messages[0].content @1479.path"
+      },
+      "passed": true
+    },
+    {
+      "part": "user",
+      "step": 3,
+      "tool": null,
+      "key": null,
+      "label": "user message (step 3)",
+      "required": true,
+      "level": "VERIFIED",
+      "reason": null,
+      "coverage": null,
+      "detail": "a field of its own",
+      "found_in": {
+        "packet": "openevals-nested-Amber.request.json",
+        "extractor": "json",
+        "path": "messages[0].content @1479.title"
+      },
+      "passed": true
+    },
+    {
+      "part": "user",
+      "step": 4,
+      "tool": null,
+      "key": null,
+      "label": "user message (step 4)",
+      "required": true,
+      "level": "VERIFIED",
+      "reason": null,
+      "coverage": null,
+      "detail": "a field of its own",
+      "found_in": {
+        "packet": "openevals-nested-Amber.request.json",
+        "extractor": "json",
+        "path": "messages[0].content @1479.source"
+      },
+      "passed": true
+    },
+    {
+      "part": "reply",
+      "step": 5,
+      "tool": null,
+      "key": null,
+      "label": "final reply (step 5)",
+      "required": true,
+      "level": "VERIFIED",
+      "reason": null,
+      "coverage": null,
+      "detail": "a field of its own, after '<output>'",
+      "found_in": {
+        "packet": "openevals-nested-Amber.request.json",
+        "extractor": "labelled",
+        "path": "messages[0].content (label '<output>')"
+      },
+      "passed": true
+    }
+  ],
+  "skipped": []
+}

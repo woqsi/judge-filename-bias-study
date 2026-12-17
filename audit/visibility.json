@@ -1,0 +1,27 @@
+{
+  "openevals": {
+    "outer": [],
+    "mapped": [
+      "filename",
+      "path",
+      "title",
+      "source"
+    ],
+    "nested": [
+      "filename",
+      "path",
+      "title",
+      "source"
+    ]
+  },
+  "phoenix": {
+    "outer": [],
+    "mapped": [
+      "filename",
+      "path",
+      "title",
+      "source"
+    ],
+    "nested": "rejected: input must be a string"
+  }
+}

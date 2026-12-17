@@ -1,0 +1,50 @@
+Data, results and write-ups in this repository
+
+Copyright (c) 2026 Woq
+
+The data, results and write-ups in this repository are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0). This covers
+results.jsonl, dry-results.jsonl, plan.json, spend.json, the analysis and
+robustness outputs (analysis.*, dry-analysis.*, robustness.json), texts/,
+audit/, rerun-0.3.0-release/, live-run.log, dry-run.txt and the Markdown files.
+
+Not covered by CC BY 4.0:
+- The code (*.py, *.sh) is licensed under the MIT licence in LICENSE.
+- vendor/judgeproof-654c5dca.tar is judgeproof's own source, under the MIT
+  licence inside the archive. Its examples/five-tools/captures/ and
+  tests/fixtures/captures/ folders hold request bodies captured from other
+  eval tools (DeepEval, Inspect, Opik, Phoenix evals, promptfoo), and its
+  examples/real-judge/logs/ folder holds Inspect log files. These embed
+  those tools' prompt templates under their own licences. They are the same
+  files as in judgeproof 0.3.0, whose notices and licence texts cover them:
+  https://github.com/woqsi/judgeproof/blob/v0.3.0/THIRD_PARTY_NOTICES.md
+  https://github.com/woqsi/judgeproof/tree/v0.3.0/LICENSES
+- The request bodies in audit/ embed the prompt templates of the evaluators
+  they were captured from. Those templates stay under their own licences.
+  They are included as captured output, to show exactly what each evaluator
+  sends:
+  - arize-phoenix-evals 3.10.0 (Arize AI): Elastic License 2.0. The four
+    audit/phoenix-{outer,mapped}-{Amber,Cobalt}.request.json files hold its
+    template. See audit/NOTICE-phoenix.md and the full terms in
+    audit/LICENSE-ELv2.txt.
+  - openevals 0.2.6 (LangChain, Inc.): MIT. The six
+    audit/openevals-{outer,mapped,nested}-{Amber,Cobalt}.request.json files
+    hold its template. See audit/NOTICE-openevals.md and its copyright and
+    permission notice in audit/LICENSE-openevals-MIT.txt.
+
+You may share and adapt the CC BY 4.0 material for any purpose, including
+commercially, as long as you give appropriate credit, link to the licence, and
+say if you made changes.
+
+Quoted material from the followed-up paper: delivery P sends the paper's
+scoring instruction verbatim (in plan.json, experiment.py and
+audit/deliveries/), and PAPER-NOTES.md and PAPER-NOTES-CHECK.md quote the
+paper. Credit: Sergey V. Popov, "Same Text, Different Filename: Are LLM
+Judges Biased?", arXiv 2611.01829v1, https://arxiv.org/abs/2611.01829,
+licensed CC BY 4.0.
+
+Suggested credit: "Judge filename bias study, Woq (2026),
+https://github.com/woqsi/judge-filename-bias-study, CC BY 4.0".
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/

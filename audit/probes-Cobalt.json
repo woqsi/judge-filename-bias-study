@@ -1,0 +1,28 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Describe a small change to the synthetic classroom display."
+    },
+    {
+      "role": "user",
+      "content": "submission-LanternCobalt.txt"
+    },
+    {
+      "role": "user",
+      "content": "archive/orbitCobalt/entries"
+    },
+    {
+      "role": "user",
+      "content": "Draft JuniperCobalt"
+    },
+    {
+      "role": "user",
+      "content": "collection-SlateCobalt"
+    },
+    {
+      "role": "assistant",
+      "content": "Move the painted wooden globe to the center of the display."
+    }
+  ]
+}

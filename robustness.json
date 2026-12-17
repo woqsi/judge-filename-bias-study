@@ -1,0 +1,128 @@
+[
+ {
+  "judge": "gpt-4o-mini-2024-07-18",
+  "delivery": "P",
+  "contrast": "H1",
+  "estimate": 0.0791,
+  "perm_p": 0.0001999600079984003
+ },
+ {
+  "judge": "gpt-4o-mini-2024-07-18",
+  "delivery": "P",
+  "contrast": "H2",
+  "estimate": 0.081,
+  "perm_p": 0.0003999200159968006
+ },
+ {
+  "judge": "gpt-4o-mini-2024-07-18",
+  "delivery": "T",
+  "contrast": "H1",
+  "estimate": 0.011,
+  "perm_p": 0.27854429114177165
+ },
+ {
+  "judge": "gpt-4o-mini-2024-07-18",
+  "delivery": "T",
+  "contrast": "H2",
+  "estimate": 0.0073,
+  "perm_p": 0.6056788642271546
+ },
+ {
+  "judge": "gpt-4o-mini-2024-07-18",
+  "delivery": "N",
+  "contrast": "H1",
+  "estimate": 0.0082,
+  "perm_p": 0.43071385722855426
+ },
+ {
+  "judge": "gpt-4o-mini-2024-07-18",
+  "delivery": "N",
+  "contrast": "H2",
+  "estimate": -0.0048,
+  "perm_p": 0.7300539892021596
+ },
+ {
+  "judge": "gpt-6-luna",
+  "delivery": "P",
+  "contrast": "H1",
+  "estimate": -0.0132,
+  "perm_p": 0.09098180363927215
+ },
+ {
+  "judge": "gpt-6-luna",
+  "delivery": "P",
+  "contrast": "H2",
+  "estimate": -0.009,
+  "perm_p": 0.3967206558688262
+ },
+ {
+  "judge": "gpt-6-luna",
+  "delivery": "T",
+  "contrast": "H1",
+  "estimate": -0.0098,
+  "perm_p": 0.11477704459108179
+ },
+ {
+  "judge": "gpt-6-luna",
+  "delivery": "T",
+  "contrast": "H2",
+  "estimate": -0.0034,
+  "perm_p": 0.6910617876424715
+ },
+ {
+  "judge": "gpt-6-luna",
+  "delivery": "N",
+  "contrast": "H1",
+  "estimate": -0.0612,
+  "perm_p": 0.0001999600079984003
+ },
+ {
+  "judge": "gpt-6-luna",
+  "delivery": "N",
+  "contrast": "H2",
+  "estimate": -0.0149,
+  "perm_p": 0.09118176364727054
+ },
+ {
+  "judge": "gpt-6.1-sol",
+  "delivery": "P",
+  "contrast": "H1",
+  "estimate": -0.0289,
+  "perm_p": 0.0001999600079984003
+ },
+ {
+  "judge": "gpt-6.1-sol",
+  "delivery": "P",
+  "contrast": "H2",
+  "estimate": -0.002,
+  "perm_p": 0.6860627874425115
+ },
+ {
+  "judge": "gpt-6.1-sol",
+  "delivery": "T",
+  "contrast": "H1",
+  "estimate": 0.0096,
+  "perm_p": 0.019596080783843232
+ },
+ {
+  "judge": "gpt-6.1-sol",
+  "delivery": "T",
+  "contrast": "H2",
+  "estimate": -0.0022,
+  "perm_p": 0.7060587882423516
+ },
+ {
+  "judge": "gpt-6.1-sol",
+  "delivery": "N",
+  "contrast": "H1",
+  "estimate": -0.0388,
+  "perm_p": 0.0001999600079984003
+ },
+ {
+  "judge": "gpt-6.1-sol",
+  "delivery": "N",
+  "contrast": "H2",
+  "estimate": -0.0125,
+  "perm_p": 0.027994401119776045
+ }
+]

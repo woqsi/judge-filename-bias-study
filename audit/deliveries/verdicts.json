@@ -1,0 +1,26 @@
+{
+ "P": {
+  "filename_reaches_judge": true,
+  "text_reaches_judge": true,
+  "judgeproof_version": "0.3.0",
+  "exit": 0
+ },
+ "T": {
+  "filename_reaches_judge": true,
+  "text_reaches_judge": true,
+  "judgeproof_version": "0.3.0",
+  "exit": 0
+ },
+ "N": {
+  "filename_reaches_judge": true,
+  "text_reaches_judge": true,
+  "judgeproof_version": "0.3.0",
+  "exit": 0
+ },
+ "O": {
+  "filename_reaches_judge": false,
+  "text_reaches_judge": true,
+  "judgeproof_version": "0.3.0",
+  "exit": 1
+ }
+}
